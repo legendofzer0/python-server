@@ -1,0 +1,24 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/hello/User
+Accept: application/json
+
+###
+GET http://127.0.0.1:8000/autoTag/meals/1
+Accept: application/json
+
+###
+GET http://127.0.0.1:8000/autoTag/workouts/1
+Accept: application/json
+
+###
+GET http://127.0.0.1:8000/autoTag/user/1
+Accept: application/json
+###
+GET http://127.0.0.1:8000/autoTag/recommendation/1
+Accept: application/json
